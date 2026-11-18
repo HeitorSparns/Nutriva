@@ -1,0 +1,343 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #fffcf1;
+    color: #174f93;
+    text-align: center;
+}
+
+h1 {
+    margin-top: 20px;
+    font-size: 70px;
+    margin-left: -1735px;
+    color: #377D22;
+}
+
+h2 {
+    font-size: 40px;
+}
+
+#had {
+    color: #377D22;
+    margin-top: 1px;
+    font-size: 30px;
+}
+
+#agadois { 
+    font-size: 25px;
+    color: white;
+}
+
+p {
+    color: #5d7693;
+}
+
+#metacaloria {
+    width: 350px;
+    height: 50px;
+    border-radius: 10px;
+    border: 3px dashed #377D22;
+    font-size: 20px;
+}
+
+/* ÁREA DO JOGO */
+
+#fundoPg {
+    margin-left: 560px;
+    margin-top: 0px;
+    height: 300px;
+    width: 450px;
+    background-color: rgba(196, 255, 91, 0.3);
+    border: 5px solid #377D22;
+    border-radius: 40px;
+}
+
+.game {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    margin-top: 30px;
+}
+
+
+/* PIRÂMIDE */
+
+.piramide {
+    margin-top: -450px;
+    margin-left: 550px;
+    width: 700px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+
+/* NÍVEIS */
+
+.nivel {
+    min-height: 110px;
+    height: auto;
+    padding: 15px 25px;
+    border: 4px solid;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    align-content: center;
+    transition: height 0.3s ease;
+}
+
+
+/* TAMANHOS */
+
+.nivel-5 {
+    width: 250px;
+    background: #e2d1ff;
+    border-color: #854acb;
+}
+
+.nivel-4 {
+    width: 400px;
+    background: #dcecff;
+    border-color: #328fe5;
+}
+
+.nivel-3 {
+    width: 520px;
+    background: #dcf2c8;
+    border-color: #63aa3d;
+}
+
+.nivel-2 {
+    width: 620px;
+    background: #fff0bb;
+    border-color: #ecb92d;
+}
+
+.nivel-1 {
+    width: 700px;
+    background: #ffd3a6;
+    border-color: #ef741b;
+}
+
+
+/* ESPAÇOS (BORDAS COM LINHAS)*/
+
+.espaco {
+    width: 75px;
+    height: 100px;
+    border: 2px dashed currentColor;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* ALIMENTOS */
+
+.alimentos {
+    margin-top: -400px;
+    width: 510px;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    gap: 12px;
+    padding: 20px;
+    background: white;
+    border: 2px solid #a9d5f7;
+    border-radius: 20px;
+}
+
+.alimento {
+    height: 100px;
+    background: white;
+    border: 2px solid #d0e3f3;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    font-size: 35px;
+    cursor: grab;
+    transition: 0.2s;
+}
+
+.alimento span {
+    font-size: 12px;
+    color: #244e79;
+    font-weight: bold;
+}
+
+.alimento:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 15px rgba(0,0,0,0.1);
+}
+
+
+/* CONTADOR */
+
+.contador {
+    position: absolute;
+    left: 15px;
+    top: 150px;
+    background: #377D22;
+    color: white;
+    padding: 25px;
+    border-radius: 20px;
+    width: 430px;
+    margin-top: 500px;
+}
+
+.contador h2 {
+    margin-top: 0;
+}
+
+#kcal {
+    font-size: 50px;
+    font-weight: bold;
+}
+
+#verificarMeta {
+    background-color: whitesmoke;
+    height: 25px;
+    width: 175px;
+    font-size: 15px;
+    border-radius: 20px;
+}
+
+#resultadoMeta {
+    font-size: 15px;
+    color: whitesmoke;
+}
+
+#logosOne {
+    height: 350px;
+    width: 190px;
+    margin-left: -1800px;
+    margin-top: -50px;
+}
+
+#fundoNome {
+    margin-left: -550px;
+}
+
+#nomeNutri {
+    margin-left: -1670px;
+    margin-top: -615px;
+    color: #377D22;
+    font-size: 120px;
+}
+
+.legenda-piramide {
+    width: 250px;
+    height: 160px;
+    margin: 15px auto;
+    margin-left: 770px;
+    margin-top: -600px;
+    background-color: #fffcf1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* ITENS DA LEGENDA */
+
+.item-legenda {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: black;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+}
+
+/* QUADRADOS COLORIDOS */
+
+.cor-legenda {
+    width: 23px;
+    height: 23px;
+    min-width: 23px;
+    border-radius: 5px;
+}
+
+/* CORES */
+
+.cor-cereais {
+    background-color: #ef741b;
+}
+
+.cor-raizes {
+    background-color: #ecb92d;
+}
+
+.cor-leguminosas {
+    background-color: #63aa3d;
+}
+
+.cor-proteinas {
+    background-color: #328fe5;
+}
+
+.cor-doces {
+    background-color: #854acb;
+}
+
+
+/* CORES DOS NÍVEIS */
+
+.categoria-cereais {
+    background-color: rgb(239, 116, 27);
+}
+
+.categoria-raizes {
+    background-color: rgb(236, 185, 45);
+}
+
+.categoria-leguminosas {
+    background-color: rgb(99, 170, 61);
+}
+
+.categoria-proteinas {
+    background-color: rgb(50, 143, 229);
+}
+
+.categoria-doces {
+    background-color: rgb(133, 74, 203);
+}
+
+/* BORDAS COLORIDAS DOS ALIMENTOS */
+
+/* Cereais */
+.alimento[data-nivel="1"] {
+    border: 3px solid #ef741b;
+}
+
+/* Raízes */
+.alimento[data-nivel="2"] {
+    border: 3px solid #ecb92d;
+}
+
+/* Leguminosas */
+.alimento[data-nivel="3"] {
+    border: 3px solid #63aa3d;
+}
+
+/* Proteínas */
+.alimento[data-nivel="4"] {
+    border: 3px solid #328fe5;
+}
+
+/* Doces */
+.alimento[data-nivel="5"] {
+    border: 3px solid #854acb;
+}

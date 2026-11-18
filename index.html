@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo da Pirâmide Alimentar V3</title>
+    <link rel="shortcut icon" type="image/x-icon" href="../Logo EVORA sf.png">
+    <link rel="stylesheet" href="./CSS/pFinal.css">
+</head>
+
+    
+<body>
+    <span><img src="./Logos-01.png" alt="Logo Nutriva" id="logosOne"></span>
+    
+<div id="fundoNome">    
+        <br>
+    <div id="fundoPg">
+        <h2 id="had">Coloque sua meta de Kcal e vaja como está se saindo!</h2>
+        <input type="number" id="metacaloria">    
+        <p>Arraste os alimentos para a pirâmide alimentar.</p>
+        <p>Lembrando, esta pirâmide é diferente, está (de baixo para cima): cereais; raizes (batata, cenoura, etc.); Legumes; Latcínios e Carnes; Doce;</p>
+    </div>
+</div>
+        <div class="game">
+
+        <!-- PIRÂMIDE -->
+        <div class="piramide">
+
+            <div class="nivel nivel-5" data-nivel="5">
+                <div class="espaco"></div>
+            </div>
+
+            <div class="nivel nivel-4" data-nivel="4">
+                <div class="espaco"></div>
+                <div class="espaco"></div>
+            </div>
+
+            <div class="nivel nivel-3" data-nivel="3">
+                <div class="espaco"></div>
+                <div class="espaco"></div>
+            </div>
+
+            <div class="nivel nivel-2" data-nivel="2">
+                <div class="espaco"></div>
+                <div class="espaco"></div>
+            </div>
+
+            <div class="nivel nivel-1" data-nivel="1">
+                <div class="espaco"></div>
+                <div class="espaco"></div>
+                <div class="espaco"></div>
+            </div>
+
+        </div>
+
+
+        <!-- ALIMENTOS QUE IRÃO NA TABELA -->
+        <div class="alimentos">
+
+            <!-- CEREAIS -->
+
+            <div class="alimento" draggable="true" data-nivel="1" data-kcal="130">
+                🍚
+                <span>Arroz</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="1" data-kcal="130">
+                🍞
+                <span>Pão</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="1" data-kcal="160">
+                🍝
+                <span>Macarrão</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="1" data-kcal="160">
+                🧇
+                <span>Waffle</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="1" data-kcal="160">
+                🥐
+                <span>Croissant</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="1" data-kcal="160">
+                🥯
+                <span>Baguete</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="1" data-kcal="50">
+                🥧
+                <span>Pão Sírio</span>
+            </div>
+
+            <!-- RAÍZES -->
+            
+            <div class="alimento" draggable="true" data-nivel="2" data-kcal="135">
+                🥔
+                <span>Batata</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="2" data-kcal="135">
+                🥕
+                <span>Cenoura</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="2" data-kcal="135">
+                🫚
+                <span>Gengibre</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="2" data-kcal="135">
+                🧅
+                <span>Cebola</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="2" data-kcal="135">
+                🍠
+                <span>Batata-doce</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="2" data-kcal="135">
+                🧄
+                <span>Alho</span>
+            </div>
+
+            <!-- LEGUMINOSAS -->
+
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="95">
+                🍎
+                <span>Maçã</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="20">
+                🥬
+                <span>Alface</span>
+            </div>
+            
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="40">
+                🥦
+                <span>Brócolis</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="105">
+                🍌
+                <span>Banana</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="60">
+                🍊
+                <span>Mexerica</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="60">
+                🥬
+                <span>Rúcula</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="40">
+                🍓
+                <span>Morango</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="30">
+                🍋
+                <span>Limão</span>
+            </div>
+            
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="90">
+                🍍
+                <span>Abacaxi</span>
+            </div>
+            
+            <div class="alimento" draggable="true" data-nivel="3" data-kcal="70">
+                🥭
+                <span>Manga</span>
+            </div>
+
+            <!-- PROTEÍNAS -->
+
+            <div class="alimento" draggable="true" data-nivel="4" data-kcal="75">
+                🥚
+                <span>Ovo</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="4" data-kcal="70">
+                🥛
+                <span>Leite</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="4" data-kcal="305">
+                🧀
+                <span>Queijo</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="4" data-kcal="720">
+                🧈
+                <span>Manteiga</span>
+            </div>
+            
+            <div class="alimento" draggable="true" data-nivel="4" data-kcal="160">
+                🍗
+                <span>Frango</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="4" data-kcal="75">
+                🫘
+                <span>Feijão</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="4" data-kcal="225">
+                🥩
+                <span>Carne</span>
+            </div>
+
+            <!-- DOCES -->
+
+            <div class="alimento" draggable="true" data-nivel="5" data-kcal="500">
+                🍫
+                <span>Chocolate</span>
+            </div>
+            
+            <div class="alimento" draggable="true" data-nivel="5" data-kcal="140">
+                🍦
+                <span>Sorvete</span>
+            </div>
+
+            <div class="alimento" draggable="true" data-nivel="5" data-kcal="170">
+                🎂
+                <span>Bolo</span>
+            </div>
+            
+            <div class="alimento" draggable="true" data-nivel="5" data-kcal="70">
+                🍯
+                <span>Doce de Leite</span>
+            </div>
+            
+            <div class="alimento" draggable="true" data-nivel="5" data-kcal="60">
+                🫙
+                <span>Geleia</span>
+            </div>
+
+        </div>
+
+
+        <!-- CONTADOR -->
+        <div class="contador">
+
+            <h2>Total de Kcal</h2>
+
+            <span id="kcal">0</span>
+
+            <p id="agadois">kcal</p>
+
+            <button id="verificarMeta">Verificar minha meta</button>
+
+            <p id="resultadoMeta"></p>
+        </div>
+
+<p id="nomeNutri">utriva</p>
+
+<div class="legenda-piramide">
+
+    <div class="item-legenda">
+        <span class="cor-legenda cor-cereais"></span>
+        <span>Cereais</span>
+    </div>
+
+    <div class="item-legenda">
+        <span class="cor-legenda cor-raizes"></span>
+        <span>Raízes</span>
+    </div>
+
+    <div class="item-legenda">
+        <span class="cor-legenda cor-leguminosas"></span>
+        <span>Leguminosas</span>
+    </div>
+
+    <div class="item-legenda">
+        <span class="cor-legenda cor-proteinas"></span>
+        <span>Proteínas</span>
+    </div>
+
+    <div class="item-legenda">
+        <span class="cor-legenda cor-doces"></span>
+        <span>Doces</span>
+    </div>
+
+</div>
+    
+
+
+<script src="./JS/pFinal.js"></script>
+
+</body>
+</html>
+
+
+
+
+<!-- VOCABULÁRIO PALAVRAS DIFÍCEIS:
+ 
+span: ocupa apenas o espaço necessário, é tipo uma Div, só que para apenas uma linha ou pouco conteúdo
+
+draggable: função para que mostre o que pode ser arrastado e o que não pode
+
+rel="shortcut icon" type="image/x-icon" -> coloca uma imagem no icone (junto com a parte onde fica o title) na aba de pesquisa
+
+
+-->
