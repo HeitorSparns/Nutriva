@@ -341,3 +341,78 @@ p {
 .alimento[data-nivel="5"] {
     border: 3px solid #854acb;
 }
+
+/* INFORMAÇÕES AO PASSAR O MOUSE */
+
+.alimento {
+    position: relative;
+    z-index: 1;
+}
+
+/* CAIXA DE INFORMAÇÕES */
+
+.alimento::after {
+    content: attr(data-kcal) " kcal\A " var(--categoria);
+
+    position: absolute;
+    bottom: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
+
+    width: 145px;
+    padding: 12px 8px;
+
+    background-color: #eaffd8;
+    border: 3px solid var(--cor-nivel);
+    border-radius: 12px;
+
+    color: #245c22;
+    font-size: 13px;
+    font-weight: bold;
+    text-align: center;
+    white-space: pre-line;
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    z-index: 100;
+}
+
+/* MOSTRAR AO PASSAR O MOUSE */
+
+.alimento:hover {
+    z-index: 100;
+}
+
+.alimento:hover::after {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* CATEGORIAS E CORES DOS ALIMENTOS */
+
+.alimento[data-nivel="1"] {
+    --cor-nivel: #ef741b;
+    --categoria: "Cereais";
+}
+
+.alimento[data-nivel="2"] {
+    --cor-nivel: #ecb92d;
+    --categoria: "Raízes";
+}
+
+.alimento[data-nivel="3"] {
+    --cor-nivel: #63aa3d;
+    --categoria: "Leguminosas";
+}
+
+.alimento[data-nivel="4"] {
+    --cor-nivel: #328fe5;
+    --categoria: "Proteínas";
+}
+
+.alimento[data-nivel="5"] {
+    --cor-nivel: #854acb;
+    --categoria: "Doces";
+}
