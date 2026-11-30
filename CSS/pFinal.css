@@ -417,7 +417,7 @@ p {
     --categoria: "Doces";
 }
 
-.hundred {
+#textoCem {
     font-size: 15px;
-    color: white;
+    color: #dcecff;
 }
