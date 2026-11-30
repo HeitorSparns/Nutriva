@@ -424,158 +424,71 @@ p {
 
 
 
+/* RESPONSIVIDADE PARA CELULARES */
+@media (max-width: 650px) {
 
+  body {
+    overflow-x: hidden;
+  }
 
+  /* Logo e título */
+  #logosOne,
+  #nomeNutri {
+    display: block;
+    position: static;
+    margin: 15px auto;
+    width: 150px;
+    height: auto;
+    font-size: 45px;
+    text-align: center;
+  }
 
+  /* Instruções */
+  #fundoNome,
+  #fundoPg {
+    position: static;
+    width: 90%;
+    height: auto;
+    margin: 15px auto;
+    padding: 15px;
+    box-sizing: border-box;
+  }
 
+  /* Área principal */
+  .game {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 10px;
+    box-sizing: border-box;
+  }
 
-/*
-   RESPONSIVIDADE - CELULARES
-*/
+  /* Pirâmide */
+  .piramide {
+    position: static;
+    width: 100%;
+    margin: 0 auto;
+    align-items: center;
+  }
 
-@media screen and (max-width: 650px) {
+  /* Alimentos */
+  .alimentos {
+    position: static;
+    width: 100%;
+    margin: 0 auto;
+    grid-template-columns: repeat(3, 1fr);
+    box-sizing: border-box;
+  }
 
-    body {
-        overflow-x: hidden;
-    }
-
-    /* INSTRUÇÕES */
-
-    #fundoPg {
-        width: 94%;
-        padding: 10px;
-        border-radius: 22px;
-    }
-
-    #had {
-        font-size: 21px;
-    }
-
-    #fundoPg p {
-        font-size: 14px;
-    }
-
-    #metacaloria {
-        width: 90%;
-        height: 45px;
-        font-size: 18px;
-    }
-
-    /* LEGENDA */
-
-    .legenda-piramide {
-        width: 100%;
-        max-width: 300px;
-    }
-
-    /* ORGANIZAÇÃO DO JOGO */
-
-    .game {
-        flex-direction: column;
-        align-items: center;
-        gap: 25px;
-        padding: 10px;
-    }
-
-    /* PIRÂMIDE */
-
-    .piramide {
-        width: 100%;
-        gap: 7px;
-    }
-
-    .nivel {
-        min-height: 75px;
-        padding: 8px;
-        gap: 8px;
-        border-width: 3px;
-    }
-
-    .nivel-1 {
-        width: 100%;
-    }
-
-    .nivel-2 {
-        width: 88%;
-    }
-
-    .nivel-3 {
-        width: 74%;
-    }
-
-    .nivel-4 {
-        width: 60%;
-    }
-
-    .nivel-5 {
-        width: 43%;
-    }
-
-    /* ESPAÇOS DA PIRÂMIDE */
-
-    .espaco {
-        width: 48px;
-        height: 65px;
-        border-radius: 8px;
-    }
-
-    /* ÁREA DE ALIMENTOS */
-
-    .alimentos {
-        width: 100%;
-        grid-template-columns: repeat(3, 1fr);
-        gap: 8px;
-        padding: 12px;
-    }
-
-    .alimento {
-        height: 85px;
-        font-size: 28px;
-    }
-
-    .alimento span {
-        font-size: 11px;
-    }
-
-    /* INFORMAÇÕES AO PASSAR O MOUSE */
-
-    .alimento::after {
-        width: 125px;
-        font-size: 12px;
-        padding: 9px 5px;
-    }
-
-    /* CONTADOR DE KCAL */
-
-    .contador {
-        width: 100%;
-        max-width: 430px;
-        padding: 20px;
-    }
-
-    .contador h2 {
-        font-size: 27px;
-    }
-
-    #kcal {
-        font-size: 40px;
-    }
-
-    #agadois {
-        font-size: 18px;
-    }
-
-    #verificarMeta {
-        width: 90%;
-        max-width: 220px;
-        height: 35px;
-    }
-
-    /* NOME DA MARCA */
-
-    #nomeNutri {
-        margin: 25px auto;
-        font-size: 45px;
-    }
+  /* Contador de calorias */
+  .contador {
+    position: static;
+    width: 90%;
+    margin: 0 auto;
+    box-sizing: border-box;
+  }
 
 }
