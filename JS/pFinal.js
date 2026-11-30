@@ -205,3 +205,67 @@ function criarNovoEspaco(nivel) {
 
     });
 }   
+
+// INICIAR ARRASTAR COM MOUSE OU TOQUE
+alimentos.forEach(alimento => {
+
+    alimento.style.touchAction = "none";
+
+    alimento.addEventListener("pointerdown", event => {
+
+        if (alimento.draggable === false) return;
+
+        alimentoSelecionado = alimento;
+        arrastando = true;
+
+        alimento.setPointerCapture(event.pointerId);
+
+        alimento.style.opacity = "0.6";
+
+    });
+
+    alimento.addEventListener("pointermove", event => {
+
+        if (!arrastando || !alimentoSelecionado) return;
+
+        alimentoSelecionado.style.transform =
+            `translate(${event.clientX - alimentoSelecionado.getBoundingClientRect().left}px,
+            ${event.clientY - alimentoSelecionado.getBoundingClientRect().top}px)`;
+
+    });
+
+    alimento.addEventListener("pointerup", event => {
+
+        if (!arrastando || !alimentoSelecionado) return;
+
+        alimentoSelecionado.style.opacity = "1";
+        alimentoSelecionado.style.transform = "";
+
+        // Encontrar o elemento que está embaixo do dedo
+        const elemento = document.elementFromPoint(
+            event.clientX,
+            event.clientY
+        );
+
+        const espaco = elemento?.closest(".espaco");
+
+        if (espaco) {
+            colocarAlimento(espaco, alimentoSelecionado);
+        }
+
+        arrastando = false;
+        alimentoSelecionado = null;
+
+    });
+
+    alimento.addEventListener("pointercancel", () => {
+
+        alimento.style.opacity = "1";
+        alimento.style.transform = "";
+
+        arrastando = false;
+        alimentoSelecionado = null;
+
+    });
+
+});
