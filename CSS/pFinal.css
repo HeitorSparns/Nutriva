@@ -416,3 +416,8 @@ p {
     --cor-nivel: #854acb;
     --categoria: "Doces";
 }
+
+.hundred {
+    font-size: 15px;
+    color: white;
+}
