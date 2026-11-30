@@ -198,7 +198,7 @@ function criarNovoEspaco(nivel) {
         } else {
 
             alert(
-                "Esse alimento pertence a outro nível da pirâmide!"
+                "Esse alimento pertence a outro nível da pirâmide! Tente outra vez!"
             );
 
         }
